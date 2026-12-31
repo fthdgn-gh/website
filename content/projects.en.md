@@ -6,6 +6,11 @@ permalink = "en/projects"
 Throughout my life, I have developed and been involved in numerous projects in various sizes. Below is a reverse chronological list of some of them that comes to mind. This list is, of course, currently incomplete. I will add future projects here.
 
 ---
+### [Engstrom](https://github.com/fthdgn-gh/Engstrom)
+
+An open source engine that plays the 2005 racing game Juiced, using the files of your own copy, on computers, phones and consoles. I wrote about it [here](/en/blog/engstrom-part-1/).
+
+---
 ### LetsBet CALP
 
 I am involved in the development and improvement of the system used by customer service.

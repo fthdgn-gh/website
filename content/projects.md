@@ -6,6 +6,11 @@ permalink = "projects"
 Hayatım boyunca bir çok irili ufaklı proje geliştirdim ve içinde bulundum. Bunlardan aklıma gelenleri ise ters kronolojik sıralı bir şekilde aşağıda. Bu liste tabii şu anda eksik. Gelecekte oluşabilecek projeleri zaman buldukça buraya yazacağım.
 
 ---
+### [Engstrom](https://github.com/fthdgn-gh/Engstrom)
+
+2005 yapımı yarış oyunu Juiced'ı, sendeki kopyanın dosyalarını kullanarak bilgisayarlarda, telefonlarda ve konsollarda çalıştıran açık kaynaklı bir oyun motoru. Hikayesini [burada](/blog/engstrom-part-1/) anlattım.
+
+---
 ### LetsBet CALP
 
 Müşteri hizmetlerinin kullandığı sistemin geliştirilmesi ve iyileştirmesinde yer alıyorum.
