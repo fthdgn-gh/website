@@ -1,0 +1,6 @@
+{{- /* The post's languages, with links to its translations: {{< read-in >}} */ -}}
+{{- $names := dict "tr" "Türkçe" "en" "English" -}}
+{{- if .Page.IsTranslated -}}
+<p><strong>{{ index $names .Page.Language.Lang }}</strong>
+{{- range .Page.Translations }} · <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}">{{ index $names .Language.Lang }}</a>{{ end }}</p>
+{{- end -}}

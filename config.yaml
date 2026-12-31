@@ -2,14 +2,16 @@ baseURL: https://fthdgn.com
 theme: PaperMod
 title: Fatih Doğan
 author: Fatih Doğan
-languageCode: tr-TR
+locale: tr-TR
 enableRobotsTXT: true
-disqusShortname: fatihdgn
+services:
+  disqus:
+    shortname: fatihdgn
 disableKinds:
   - taxonomy
 ignoreErrors:
   - error-disable-taxonomy
-DefaultContentLanguage: tr
+defaultContentLanguage: tr
 menu:
   main:
     - identifier: projects
@@ -22,6 +24,8 @@ permalinks:
   videos: /videos/:slug
 languages:
   tr:
+    label: Türkçe
+    locale: tr-TR
     menu:
       main:
         - identifier: projects
@@ -30,6 +34,8 @@ languages:
           weight: 10
     weight: 1
   en:
+    label: English
+    locale: en
     menu:
       main:
         - identifier: projects
